@@ -4503,9 +4503,9 @@ graphemer@^1.4.0:
   version "1.4.0"
   resolved "https://registry.npmjs.org/graphemer/-/graphemer-1.4.0.tgz"
 
-gsap@^3.12.2:
-  version "3.12.2"
-  resolved "https://registry.npmjs.org/gsap/-/gsap-3.12.2.tgz"
+gsap@^3.15.1:
+  version "3.15.1"
+  resolved "https://registry.yarnpkg.com/gsap/-/gsap-3.15.1.tgz#593af220d8bec874b30c4f4b2f459057bf6fe5a1"
 
 gzip-size@^6.0.0:
   version "6.0.0"
